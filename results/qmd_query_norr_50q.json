@@ -1,0 +1,1227 @@
+{
+  "system": "qmd",
+  "mode": "Hybrid (BM25+Vec+Expand, no rerank)",
+  "dataset": "LongMemEval",
+  "total_questions": 50,
+  "top_k": 10,
+  "elapsed_seconds": 653.7,
+  "avg_latency_ms": 13074.8,
+  "metrics": {
+    "R@1": 0.64,
+    "R@5": 0.88,
+    "R@10": 0.92,
+    "MRR": 0.7453333333333334,
+    "NDCG@10": 0.7886170106970931
+  },
+  "by_category": {
+    "single-session-user": {
+      "R@1": 0.64,
+      "R@5": 0.88,
+      "R@10": 0.92,
+      "MRR": 0.7453333333333334,
+      "NDCG@10": 0.7886170106970931
+    }
+  },
+  "per_question": [
+    {
+      "question_id": "e47becba",
+      "question": "What degree did I graduate with?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_280352e9"
+      ],
+      "retrieved_ids": [
+        "f6859b48_2",
+        "sharegpt_8dJs7Ai_0",
+        "ultrachat_458322",
+        "e27891d3_2",
+        "sharegpt_Jcy1CVN_0",
+        "sharegpt_PdnvIns_0",
+        "sharegpt_QZMeA7V_17",
+        "ultrachat_422229",
+        "sharegpt_UnjngE7_65",
+        "answer_280352e9"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "hit_at_10": true,
+      "mrr": 0.1
+    },
+    {
+      "question_id": "118b2229",
+      "question": "How long is my daily commute to work?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_40a90d51"
+      ],
+      "retrieved_ids": [
+        "sharegpt_brc2wJS_109",
+        "5209e813_2",
+        "sharegpt_dabXXRO_10",
+        "004edb32",
+        "afe04238_1",
+        "7d8b5834_1",
+        "1f88b2b3",
+        "ultrachat_311002",
+        "b5f561f5_2",
+        "sharegpt_0Zvzz4F_0"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "hit_at_10": false,
+      "mrr": 0.0
+    },
+    {
+      "question_id": "51a45a95",
+      "question": "Where did I redeem a $5 coupon on coffee creamer?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_d61669c7"
+      ],
+      "retrieved_ids": [
+        "answer_d61669c7",
+        "217debf7",
+        "5c44d9fe_1",
+        "d680a212_1",
+        "4f435d20_2",
+        "07ba9acd_2",
+        "sharegpt_MKMWjX0_25",
+        "127fd1c9",
+        "ultrachat_202740",
+        "07d1915d_1"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "58bf7951",
+      "question": "What play did I attend at the local community theater?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_355c48bb"
+      ],
+      "retrieved_ids": [
+        "answer_355c48bb",
+        "07b7a667_1",
+        "5b83c26e_1",
+        "987b36db_2",
+        "sharegpt_DGiqvVv_270",
+        "11302335_3",
+        "sharegpt_9qAGH5s_0",
+        "sharegpt_M84blrA_53",
+        "sharegpt_CvVLg2J_18",
+        "ultrachat_365156"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "1e043500",
+      "question": "What is the name of the playlist I created on Spotify?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_3e012175"
+      ],
+      "retrieved_ids": [
+        "sharegpt_85Y0l0J_365",
+        "be324b2e_1",
+        "answer_3e012175",
+        "ultrachat_43823",
+        "2d0d0004",
+        "sharegpt_Clr6oyu_0",
+        "8020d945_2",
+        "c285b705_2",
+        "d8a6c437",
+        "ultrachat_59272"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 0.3333333333333333
+    },
+    {
+      "question_id": "c5e8278d",
+      "question": "What was my last name before I changed it?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_f6168136"
+      ],
+      "retrieved_ids": [
+        "answer_f6168136",
+        "64767b7f",
+        "89b1028d_1",
+        "d777e7da_1",
+        "3fa35683_7",
+        "f58317c6",
+        "fc6549b2",
+        "524597e4_1",
+        "sharegpt_xn73jOf_303",
+        "b1265fd7_1"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "6ade9755",
+      "question": "Where do I take yoga classes?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_9398da02"
+      ],
+      "retrieved_ids": [
+        "answer_9398da02",
+        "5d049e3c",
+        "de5634fc_2",
+        "5df2f487",
+        "e49a0b52_1",
+        "ultrachat_462",
+        "sharegpt_E9Egq9q_0",
+        "ultrachat_62167",
+        "ultrachat_270925",
+        "7c5ab02a_2"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "6f9b354f",
+      "question": "What color did I repaint my bedroom walls?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_feb5200f"
+      ],
+      "retrieved_ids": [
+        "answer_feb5200f",
+        "fd961e54_1",
+        "68d4de04_2",
+        "0c0f2449_2",
+        "de877349",
+        "36828c66_2",
+        "c22eca8c_1",
+        "38e4b795_2",
+        "ultrachat_549317",
+        "sharegpt_btNPIXV_0"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "58ef2f1c",
+      "question": "When did I volunteer at the local animal shelter's fundraising dinner?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_59547700"
+      ],
+      "retrieved_ids": [
+        "answer_59547700",
+        "e6ab6a7b_2",
+        "6d13e73a_2",
+        "ultrachat_246324",
+        "ultrachat_485646",
+        "e82ce7cd_1",
+        "ultrachat_151027",
+        "ultrachat_5212",
+        "ultrachat_477344",
+        "ultrachat_416428"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "f8c5f88b",
+      "question": "Where did I buy my new tennis racket from?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_c3567066"
+      ],
+      "retrieved_ids": [
+        "answer_c3567066",
+        "15232887_1",
+        "46575f0d",
+        "68ace657_1",
+        "3b5205b6_1",
+        "91880423",
+        "84a93262",
+        "54e9197a",
+        "eccc6e84_2",
+        "629f17b4_1"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "5d3d2817",
+      "question": "What was my previous occupation?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_235eb6fb"
+      ],
+      "retrieved_ids": [
+        "sharegpt_BKl952A_23",
+        "ultrachat_106114",
+        "72f053da_2",
+        "670ca40e",
+        "ultrachat_384575",
+        "ultrachat_371333",
+        "sharegpt_ebWP6Hz_0",
+        "f0ecaea5_1",
+        "sharegpt_Gdrz2qz_15",
+        "sharegpt_VuQnjeB_0"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "hit_at_10": false,
+      "mrr": 0.0
+    },
+    {
+      "question_id": "7527f7e2",
+      "question": "How much did I spend on a designer handbag?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_7cb94507"
+      ],
+      "retrieved_ids": [
+        "answer_7cb94507",
+        "1cafd864_3",
+        "864a563d_3",
+        "ultrachat_54556",
+        "sharegpt_74Lf1rT_24",
+        "18a06652_3",
+        "eae6a7c0",
+        "44bbd8cd_2",
+        "7712aded",
+        "4e2acecc"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "c960da58",
+      "question": "How many playlists do I have on Spotify?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_e05e4612"
+      ],
+      "retrieved_ids": [
+        "answer_e05e4612",
+        "89d3053f",
+        "sharegpt_VN4DQKO_0",
+        "b65f51fb_5",
+        "793ff37a",
+        "e7cc239c_4",
+        "ae15e8b6_2",
+        "sharegpt_9iUZNsL_0",
+        "sharegpt_ErOTMZ3_59",
+        "f01feb31"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "3b6f954b",
+      "question": "Where did I attend for my study abroad program?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_94030872"
+      ],
+      "retrieved_ids": [
+        "answer_94030872",
+        "ultrachat_572251",
+        "sharegpt_vWCvD89_0",
+        "c566edbb_3",
+        "sharegpt_NbaVdlj_9",
+        "ultrachat_227234",
+        "sharegpt_XYnZHIX_10",
+        "4ed9cd1b_1",
+        "90b1c6d4_2",
+        "sharegpt_tgr1bpv_17"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "726462e0",
+      "question": "What was the discount I got on my first purchase from the new clothing brand?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_f38f679b"
+      ],
+      "retrieved_ids": [
+        "cdd9704d_1",
+        "ultrachat_450587",
+        "741c6781_1",
+        "9c05acfe_2",
+        "sharegpt_SYm10tk_0",
+        "d7f17dba",
+        "ultrachat_253460",
+        "ultrachat_135487",
+        "6ef99651_2",
+        "7e4dab66_1"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "hit_at_10": false,
+      "mrr": 0.0
+    },
+    {
+      "question_id": "94f70d80",
+      "question": "How long did it take me to assemble the IKEA bookshelf?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_c63c0458"
+      ],
+      "retrieved_ids": [
+        "answer_c63c0458",
+        "34deeb0c_2",
+        "58de8f9b",
+        "ultrachat_172828",
+        "sharegpt_6fTnCnw_76",
+        "ultrachat_337472",
+        "ultrachat_476942",
+        "b015c3c3_1",
+        "5832a64a",
+        "2ae4f277_1"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "66f24dbb",
+      "question": "What did I buy for my sister's birthday gift?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_fea2e4d3"
+      ],
+      "retrieved_ids": [
+        "answer_fea2e4d3",
+        "89452526_2",
+        "9ee11d04_2",
+        "798e4ba3_2",
+        "aeb3818c_2",
+        "8d46b8fa_1",
+        "3fa35683_7",
+        "7732b1cc",
+        "sharegpt_EvgMYt3_8",
+        "8d015d9d_4"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "ad7109d1",
+      "question": "What speed is my new internet plan?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_679840f8"
+      ],
+      "retrieved_ids": [
+        "answer_679840f8",
+        "06121f7f_1",
+        "af4d4ecd_4",
+        "ultrachat_74974",
+        "ultrachat_50497",
+        "3030efec_2",
+        "f2939479_1",
+        "ultrachat_150417",
+        "a041cdd4_4",
+        "6f80636a_2"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "af8d2e46",
+      "question": "How many shirts did I pack for my 5-day trip to Costa Rica?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_82a04f59"
+      ],
+      "retrieved_ids": [
+        "38e4b795_2",
+        "answer_82a04f59",
+        "32a67b35",
+        "13047a02",
+        "4d49a574_2",
+        "33c3b457",
+        "73d5f10c",
+        "db6ddaba",
+        "d5a6f455_2",
+        "sharegpt_3D3oQC0_260"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 0.5
+    },
+    {
+      "question_id": "dccbc061",
+      "question": "What was my previous stance on spirituality?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_8f276838"
+      ],
+      "retrieved_ids": [
+        "answer_8f276838",
+        "sharegpt_6cz1Sq6_189",
+        "ultrachat_343",
+        "9334f70b_3",
+        "ultrachat_519037",
+        "ultrachat_114448",
+        "sharegpt_6lBVIXU_0",
+        "sharegpt_B8pPdA9_17",
+        "f4f4b504_2",
+        "8d74c5f6"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "c8c3f81d",
+      "question": "What brand are my favorite running shoes?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_761acef8"
+      ],
+      "retrieved_ids": [
+        "answer_761acef8",
+        "66e94928",
+        "19ec83c5_1",
+        "2b16f3d6_1",
+        "eb403c80_2",
+        "25432e10",
+        "2aa70c9c_2",
+        "b818e2a1_1",
+        "e89b6be2_2",
+        "9bec5593_1"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "8ebdbe50",
+      "question": "What certification did I complete last month?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_8ad8a34f"
+      ],
+      "retrieved_ids": [
+        "answer_8ad8a34f",
+        "b53f447a_1",
+        "90f16f14_2",
+        "27d378b2_3",
+        "sharegpt_c0PdB3l_0",
+        "407dd888",
+        "sharegpt_MeJf0I0_31",
+        "6217185b_1",
+        "12cff183_1",
+        "d87ea945"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "6b168ec8",
+      "question": "How many bikes do I own?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_e623ae87"
+      ],
+      "retrieved_ids": [
+        "ultrachat_249928",
+        "sharegpt_hUhgRkO_0",
+        "answer_e623ae87",
+        "ultrachat_414934",
+        "65bc93cf_2",
+        "ultrachat_473",
+        "33dff20c_3",
+        "443688cc_2",
+        "sharegpt_EyT890C_0",
+        "285a29e7_2"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 0.3333333333333333
+    },
+    {
+      "question_id": "75499fd8",
+      "question": "What breed is my dog?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_723bf11f"
+      ],
+      "retrieved_ids": [
+        "answer_723bf11f",
+        "18b0d357_1",
+        "sharegpt_ucYF3Uv_15",
+        "sharegpt_ODvipYd_0",
+        "sharegpt_WetAHhj_0",
+        "3e8f07c9_1",
+        "eb0d8dc1_7",
+        "7d054e90_2",
+        "sharegpt_1kE6haW_276",
+        "sharegpt_7jNclxT_13"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "21436231",
+      "question": "How many largemouth bass did I catch on my fishing trip to Lake Michigan?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_1e6d4567"
+      ],
+      "retrieved_ids": [
+        "answer_1e6d4567",
+        "sharegpt_wrwD6bG_0",
+        "ultrachat_159732",
+        "ultrachat_219234",
+        "2fd8bf73_1",
+        "4bebc783_2",
+        "d0785ee9_1",
+        "6bd0b406_1",
+        "sharegpt_NxG2nGm_298",
+        "ultrachat_236469"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "95bcc1c8",
+      "question": "How many amateur comedians did I watch perform at the open mic night?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_cb742a61"
+      ],
+      "retrieved_ids": [
+        "answer_cb742a61",
+        "f64c4793_2",
+        "c00077f5_2",
+        "27d9e492_2",
+        "99e5e380",
+        "abeda028",
+        "ultrachat_94295",
+        "sharegpt_J3KJuOr_0",
+        "37b1051a_2",
+        "e84415e5"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "0862e8bf",
+      "question": "What is the name of my cat?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_c6fd8ebd"
+      ],
+      "retrieved_ids": [
+        "answer_c6fd8ebd",
+        "02b63d04_3",
+        "ultrachat_357044",
+        "b209867b",
+        "2442d5b9",
+        "sharegpt_MTUnqho_0",
+        "381b80a3",
+        "sharegpt_3BkB8g5_0",
+        "sharegpt_sCFErnY_22",
+        "ultrachat_408906"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "853b0a1d",
+      "question": "How old was I when my grandma gave me the silver necklace?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_69811d4a"
+      ],
+      "retrieved_ids": [
+        "answer_69811d4a",
+        "sharegpt_n3MgsgL_0",
+        "ultrachat_376940",
+        "c70f9f9c",
+        "3fa35683_3",
+        "f7a61595_4",
+        "643a4cf2_1",
+        "128082f8_1",
+        "701ea427_1",
+        "sharegpt_B7mSlfQ_55"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "a06e4cfe",
+      "question": "What is my preferred gin-to-vermouth ratio for a classic gin martini?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_6fe9fb49"
+      ],
+      "retrieved_ids": [
+        "answer_6fe9fb49",
+        "0c891c0b_1",
+        "af257b0b_2",
+        "2345468a",
+        "e2cd250e_3",
+        "fe3632bd_1",
+        "sharegpt_3swiY8I_36",
+        "02f9bedb_2",
+        "ultrachat_375718",
+        "de64539a_2"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "37d43f65",
+      "question": "How much RAM did I upgrade my laptop to?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_55161935"
+      ],
+      "retrieved_ids": [
+        "4050ebff_5",
+        "answer_55161935",
+        "c8c3892a_1",
+        "ultrachat_521127",
+        "3dcf1e0b_2",
+        "105d4e04_2",
+        "63587769",
+        "ffe473f3_1",
+        "ultrachat_548962",
+        "ca12cb71_1"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 0.5
+    },
+    {
+      "question_id": "b86304ba",
+      "question": "How much is the painting of a sunset worth in terms of the amount I paid for it?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_645b0329"
+      ],
+      "retrieved_ids": [
+        "3b73120a_1",
+        "answer_645b0329",
+        "e831a29f_1",
+        "8e9425ef_1",
+        "ae00973d_4",
+        "ultrachat_328696",
+        "5cc9b056",
+        "sharegpt_P1RbLxL_11",
+        "sharegpt_xGoJZ6Z_0",
+        "fe1e4351_1"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 0.5
+    },
+    {
+      "question_id": "d52b4f67",
+      "question": "Where did I attend my cousin's wedding?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_0df6aa4b"
+      ],
+      "retrieved_ids": [
+        "answer_0df6aa4b",
+        "62a6d083",
+        "d31c3ec8_3",
+        "0840765f_1",
+        "sharegpt_R7HXgfu_9",
+        "29545df8_1",
+        "84daebd7_1",
+        "da1797c4_1",
+        "ultrachat_416577",
+        "sharegpt_MM7pEKH_0"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "25e5aa4f",
+      "question": "Where did I complete my Bachelor's degree in Computer Science?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_986de8c3"
+      ],
+      "retrieved_ids": [
+        "sharegpt_SwdaeDm_15",
+        "answer_986de8c3",
+        "18807892_4",
+        "sharegpt_6MPnc5F_9",
+        "sharegpt_rqvR1Ep_0",
+        "48f804a3",
+        "c388319c_1",
+        "1de862d6_2",
+        "ca5ff3b4",
+        "sharegpt_maZZMgz_0"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 0.5
+    },
+    {
+      "question_id": "caf9ead2",
+      "question": "How long did it take to move to the new apartment?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_0714183a"
+      ],
+      "retrieved_ids": [
+        "answer_0714183a",
+        "9f8bdd23_1",
+        "44713827_2",
+        "86974d49",
+        "ultrachat_30245",
+        "ultrachat_137778",
+        "sharegpt_3D3oQC0_213",
+        "7ae303b7_1",
+        "sharegpt_Ekdr15j_0",
+        "e18a6f0b_4"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "8550ddae",
+      "question": "What type of cocktail recipe did I try last weekend?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_c8354ae9"
+      ],
+      "retrieved_ids": [
+        "answer_c8354ae9",
+        "71cf5aeb_3",
+        "a7189b75",
+        "e10dfffb_1",
+        "9deebbc2_2",
+        "d2cb1f8c",
+        "ultrachat_365941",
+        "sharegpt_H6HtBTs_7",
+        "f716720c_4",
+        "fa3c1896"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "60d45044",
+      "question": "What type of rice is my favorite?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_9cddca88"
+      ],
+      "retrieved_ids": [
+        "answer_9cddca88",
+        "sharegpt_42tUQ8S_0",
+        "a76e7e3c_2",
+        "sharegpt_vRXR59F_0",
+        "26bc645b_5",
+        "446173bb_1",
+        "af4d4ecd_2",
+        "sharegpt_gzocj9T_0",
+        "025c9e24_1",
+        "ultrachat_459954"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "3f1e9474",
+      "question": "Who did I have a conversation with about destiny?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_57fc1954"
+      ],
+      "retrieved_ids": [
+        "answer_57fc1954",
+        "sharegpt_KvC1uli_0",
+        "ultrachat_477598",
+        "205f348b_2",
+        "f67d993a_4",
+        "ultrachat_14392",
+        "ultrachat_517605",
+        "d771ea6d_2",
+        "e93e2bcb",
+        "sharegpt_cM3OvaA_0"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "86b68151",
+      "question": "Where did I buy my new bookshelf from?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_dc11c1eb"
+      ],
+      "retrieved_ids": [
+        "answer_dc11c1eb",
+        "4e671700",
+        "d8454317_4",
+        "0abaca24_1",
+        "eed7b3ac_2",
+        "0f8d5f3c_1",
+        "sharegpt_ml8x0uL_15",
+        "d1bd26fb_2",
+        "sharegpt_DIhdEBe_0",
+        "159ab103"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "577d4d32",
+      "question": "What time do I stop checking work emails and messages?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_0dd4d99a"
+      ],
+      "retrieved_ids": [
+        "26f9a255_1",
+        "cba89032",
+        "ultrachat_125084",
+        "6e2cca63_2",
+        "2c0d04d6_1",
+        "6b42c631_2",
+        "caefc9a7_1",
+        "92a6a6f7_2",
+        "88925167_1",
+        "ultrachat_489067"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "hit_at_10": false,
+      "mrr": 0.0
+    },
+    {
+      "question_id": "ec81a493",
+      "question": "How many copies of my favorite artist's debut album were released worldwide?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_ed1982fc"
+      ],
+      "retrieved_ids": [
+        "ab4643a2_4",
+        "ultrachat_426070",
+        "ultrachat_293237",
+        "ffbd49a4",
+        "4ed321f9",
+        "answer_ed1982fc",
+        "ultrachat_142535",
+        "0ba46bdc_3",
+        "d2fc150a_1",
+        "ultrachat_413665"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "hit_at_10": true,
+      "mrr": 0.16666666666666666
+    },
+    {
+      "question_id": "15745da0",
+      "question": "How long have I been collecting vintage cameras?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_586de428"
+      ],
+      "retrieved_ids": [
+        "07d33eaa",
+        "answer_586de428",
+        "39948bcf_5",
+        "66fc6f25",
+        "ultrachat_446016",
+        "ultrachat_383425",
+        "1c662b7b_1",
+        "sharegpt_IzpzBot_0",
+        "4cbb6dd2",
+        "4963e403"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 0.5
+    },
+    {
+      "question_id": "e01b8e2f",
+      "question": "Where did I go on a week-long trip with my family?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_5ca6cd28"
+      ],
+      "retrieved_ids": [
+        "1aaf8057_3",
+        "3392c0c7",
+        "answer_5ca6cd28",
+        "d4cdb464",
+        "8be2c3f1",
+        "ultrachat_144844",
+        "8acfa731",
+        "b2543a58_3",
+        "e74be4c6_4",
+        "86c5d31d"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 0.3333333333333333
+    },
+    {
+      "question_id": "bc8a6e93",
+      "question": "What did I bake for my niece's birthday party?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_e6143162"
+      ],
+      "retrieved_ids": [
+        "answer_e6143162",
+        "ultrachat_184007",
+        "b869d7ed_2",
+        "05594106_1",
+        "c6bed037_1",
+        "623ea729_1",
+        "1cb7a6c4_4",
+        "76f45aa4_2",
+        "a1b3dd27_1",
+        "552c7fd0"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "ccb36322",
+      "question": "What is the name of the music streaming service have I been using lately?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_f1fbb330"
+      ],
+      "retrieved_ids": [
+        "0e349efa",
+        "bdcee74e_3",
+        "answer_f1fbb330",
+        "8b1019b8_1",
+        "06eccfec",
+        "d03098f9",
+        "28a45124",
+        "ultrachat_203880",
+        "ultrachat_349953",
+        "sharegpt_qVZ4VWm_0"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 0.3333333333333333
+    },
+    {
+      "question_id": "001be529",
+      "question": "How long did I wait for the decision on my asylum application?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_530960c1"
+      ],
+      "retrieved_ids": [
+        "answer_530960c1",
+        "a244d459",
+        "3c11dc79",
+        "sharegpt_NOBTl9Z_9",
+        "sharegpt_MtrF4Lm_0",
+        "93aff0d7_1",
+        "2c1537ff",
+        "ultrachat_499876",
+        "ultrachat_351532",
+        "ultrachat_95472"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "b320f3f8",
+      "question": "What type of action figure did I buy from a thrift store?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_5cc9b056"
+      ],
+      "retrieved_ids": [
+        "514a7856_2",
+        "85272e7e",
+        "answer_5cc9b056",
+        "66ffbb8b_1",
+        "sharegpt_ZB4vsDI_5",
+        "f2797fac",
+        "sharegpt_S8gExpS_35",
+        "5e4bb245_2",
+        "f7a94ac9_3",
+        "sharegpt_bMeRfJz_0"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 0.3333333333333333
+    },
+    {
+      "question_id": "19b5f2b3",
+      "question": "How long was I in Japan for?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_5ff494b9"
+      ],
+      "retrieved_ids": [
+        "b951f8c6_2",
+        "answer_5ff494b9",
+        "890eafb4_2",
+        "f379d356_1",
+        "0f09447b",
+        "0f73eee7_2",
+        "b65f51fb_5",
+        "sharegpt_I0Wgney_11",
+        "ultrachat_8325",
+        "fbe6fa2c_1"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 0.5
+    },
+    {
+      "question_id": "4fd1909e",
+      "question": "Where did I attend the Imagine Dragons concert?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_2952aee4"
+      ],
+      "retrieved_ids": [
+        "answer_2952aee4",
+        "sharegpt_NxG2nGm_298",
+        "3dc02d26_1",
+        "1fca10eb",
+        "ultrachat_477397",
+        "sharegpt_KfwaCrk_0",
+        "ultrachat_162975",
+        "7032ebca_2",
+        "sharegpt_I2cfkPp_0",
+        "ultrachat_290653"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "545bd2b5",
+      "question": "How much screen time have I been averaging on Instagram per day?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_47ffab4c"
+      ],
+      "retrieved_ids": [
+        "answer_47ffab4c",
+        "69dc0888",
+        "ultrachat_257446",
+        "b7f69a7d_1",
+        "d1a1b9ea_1",
+        "ultrachat_10653",
+        "5fb3b5ac",
+        "fd18c316",
+        "sharegpt_nuYnG53_0",
+        "32615aa6_3"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "8a137a7f",
+      "question": "What type of bulb did I replace in my bedside lamp?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_15d63a22"
+      ],
+      "retrieved_ids": [
+        "sharegpt_d9GL0oF_0",
+        "sharegpt_tR1SJyb_0",
+        "answer_15d63a22",
+        "sharegpt_oXgiN7q_131",
+        "fcff2dc4_3",
+        "65ca99fb_1",
+        "e05e4612",
+        "e7cc9c25_1",
+        "6bb37368",
+        "20507d15_2"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 0.3333333333333333
+    }
+  ]
+}
