@@ -160,17 +160,22 @@ We published all code, all results, and the reproduction scripts. Anyone can run
 
 ## What We Did Next — and What Remains
 
-After the initial BM25 benchmark, we implemented and tested two enhancements:
+After the initial BM25 benchmark, we implemented and tested four approaches:
 
 **Done: Temporal date parsing** (+0.6% R@5, 3 fixes, 0 regressions). Parses "last Tuesday," "two weeks ago," "past month" and boosts sessions within the resolved date window. Cost: +10ms latency. Verdict: **integrate into production**.
 
-**Done: Keyword overlap boosting** (+0.2% R@5). The MemPalace hybrid_v4 formula adapted to BM25 scores. Verdict: marginal — BM25 IDF already captures this signal.
+**Done: Keyword overlap boosting** (+0.2% R@5, combined with temporal). The MemPalace hybrid_v4 formula adapted to BM25 scores. Marginal standalone gain — BM25 IDF already captures most of this signal — but useful in combination.
 
-**Done: Hybrid BM25 + all-MiniLM-L6-v2** (same model as MemPalace). Verdict: **does not improve overall R@5** (97.0% < 97.4% enhanced BM25). Embeddings help on preferences and multi-session but hurt on temporal and factual queries. Global hybrid is a net negative.
+**Done: Hybrid BM25 + all-MiniLM-L6-v2** (same model as MemPalace). Verdict: **does not improve overall R@5** (97.0% < 97.4% enhanced BM25). Embeddings help on preferences (86.7% → 90.0%) and multi-session (96.2% → 98.5%) but hurt on temporal (97.0% → 95.5%) and single-session-user (98.6% → 97.1%). Global hybrid is a net negative.
+
+**Done: QMD query expansion — verdict: concept works, overhead too high.** We ran [QMD](https://github.com/tobi/qmd) (Qwen3 0.6B GGUF, local) on a 50-question subset across two modes:
+
+- *QMD search (FTS5 BM25)* — 64% R@5 at 2,561ms. SQLite FTS5 significantly underperforms Okapi BM25 (96.8%), confirming that BM25 implementation quality matters enormously.
+- *QMD query (BM25+Vec+Expand, no rerank)* — **88% R@5 at 13,075ms**. LLM query expansion brings R@5 from 64% → 88% within QMD's pipeline — but still 8.8 points below our BM25 baseline (96.8%) at **650x the latency** (13,075ms vs 20ms).
+
+The concept of query expansion for preference-type queries remains promising, but the infrastructure overhead requires a lighter implementation — a targeted micro-call, not a full GGUF pipeline, for the 6% of queries that need it.
 
 **Next: Selective hybrid routing** — classify queries and route to BM25 or hybrid based on query type. Preference and multi-session → hybrid. Everything else → BM25 enhanced.
-
-**Next: QMD integration** — [QMD](https://github.com/tobi/qmd) offers LLM-based query expansion and re-ranking (Qwen3 0.6B, local GGUF). Query expansion could close the preference gap (86.7%) by expanding "dinner with homegrown herbs" to include "cooking, garden, basil."
 
 **Next: LoCoMo benchmark** (1,986 multi-hop questions) — stress-test the multi-session weakness we identified.
 
