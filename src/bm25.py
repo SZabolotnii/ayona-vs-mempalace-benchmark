@@ -16,9 +16,11 @@ def tokenize(text: str) -> List[str]:
 
 
 class BM25:
-    def __init__(self, corpus: List[str], k1: float = 1.5, b: float = 0.75):
+    def __init__(self, corpus: List[str], k1: float = 1.5, b: float = 0.75,
+                 tokenize_fn=None):
         self.k1, self.b = k1, b
-        self.corpus = [tokenize(doc) for doc in corpus]
+        self._tokenize = tokenize_fn or tokenize
+        self.corpus = [self._tokenize(doc) for doc in corpus]
         self.N = len(self.corpus)
         self.avgdl = sum(len(d) for d in self.corpus) / max(self.N, 1)
         self.df: Counter = Counter()
@@ -46,7 +48,7 @@ class BM25:
         return s
 
     def search(self, query: str, top_k: int = 30) -> List[Tuple[float, int]]:
-        tokens = tokenize(query)
+        tokens = self._tokenize(query)
         scores = [(self.score(tokens, i), i) for i in range(self.N)]
         scores.sort(reverse=True)
         return scores[:top_k]

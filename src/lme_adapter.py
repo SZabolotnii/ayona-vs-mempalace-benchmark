@@ -69,9 +69,23 @@ def run_benchmark(
     top_k: int = 10,
     limit: int = 0,
     verbose: bool = False,
+    language: str = "en",
+    tokenize_fn=None,
 ) -> list:
     if limit > 0:
         data = data[:limit]
+
+    # Select language-specific enhancement functions
+    if language == "uk":
+        from uk_enhancements import (
+            parse_temporal_range_uk as _parse_temporal_range,
+            temporal_boost_scores_uk as _temporal_boost_scores,
+            keyword_boost_scores_uk as _keyword_boost_scores,
+        )
+    else:
+        _parse_temporal_range = parse_temporal_range
+        _temporal_boost_scores = temporal_boost_scores
+        _keyword_boost_scores = keyword_boost_scores
 
     results = []
     total = len(data)
@@ -90,19 +104,23 @@ def run_benchmark(
         session_dates = item.get("haystack_dates", [])
         question_date = item.get("question_date", "")
 
-        # BM25
-        bm25 = BM25(texts) if use_bm25 else None
+        # BM25 (with optional custom tokenizer for lemmatization)
+        bm25 = BM25(texts, tokenize_fn=tokenize_fn) if use_bm25 else None
         bm25_hits = bm25.search(question, top_k=30) if bm25 else []
 
         # Temporal boosting
         if use_temporal and bm25_hits and question_date:
-            t_range = parse_temporal_range(question, question_date)
+            t_range = _parse_temporal_range(question, question_date)
             if t_range:
-                bm25_hits = temporal_boost_scores(bm25_hits, session_dates, t_range)
+                bm25_hits = _temporal_boost_scores(bm25_hits, session_dates, t_range)
 
         # Keyword overlap boosting
         if use_kw and bm25_hits:
-            bm25_hits = keyword_boost_scores(bm25_hits, question, texts)
+            if language == "uk":
+                bm25_hits = _keyword_boost_scores(bm25_hits, question, texts,
+                                                   tokenize_fn=tokenize_fn)
+            else:
+                bm25_hits = _keyword_boost_scores(bm25_hits, question, texts)
 
         # Vector search
         vec_hits = []
@@ -162,11 +180,28 @@ def main():
     parser.add_argument("--limit", type=int, default=0, help="Limit questions (0=all)")
     parser.add_argument("--out", default="results/ayona_bm25_500q.json")
     parser.add_argument("--verbose", "-v", action="store_true")
+    parser.add_argument("--language", choices=["en", "uk"], default="en",
+                        help="Language of the dataset (en=English, uk=Ukrainian)")
+    parser.add_argument("--lemmatize", action="store_true",
+                        help="Use pymorphy2 lemmatization (--language uk only). "
+                             "Requires: pip install pymorphy2 pymorphy2-dicts-uk")
     args = parser.parse_args()
+
+    # Resolve tokenizer
+    tokenize_fn = None
+    if args.lemmatize:
+        if args.language != "uk":
+            print("WARNING: --lemmatize is only supported with --language uk. Ignoring.")
+        else:
+            from uk_enhancements import make_lemmatizer
+            tokenize_fn = make_lemmatizer()
+            print("  Lemmatizer: pymorphy2 (Ukrainian)")
 
     print(f"Loading LongMemEval from {args.data_file}...")
     data = load_lme(args.data_file)
     print(f"  {len(data)} questions loaded")
+    if args.language == "uk":
+        print(f"  Language: Ukrainian | Lemmatize: {args.lemmatize}")
 
     embedder = None
     if args.mode in ("vector", "hybrid", "enhanced_hybrid"):
@@ -189,15 +224,24 @@ def main():
     results = run_benchmark(
         data, mode=args.mode, embedder=embedder,
         top_k=args.top_k, limit=args.limit, verbose=args.verbose,
+        language=args.language, tokenize_fn=tokenize_fn,
     )
     elapsed = time.time() - t_start
 
     overall = aggregate_metrics(results)
     by_category = aggregate_by_category(results)
 
+    mode_label = args.mode
+    if args.language == "uk":
+        mode_label += "_uk"
+    if args.lemmatize:
+        mode_label += "_lemma"
+
     report = {
         "system": "ayona",
-        "mode": args.mode,
+        "mode": mode_label,
+        "language": args.language,
+        "lemmatized": args.lemmatize,
         "dataset": "LongMemEval",
         "total_questions": len(results),
         "top_k": args.top_k,
