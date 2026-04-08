@@ -1,0 +1,269 @@
+{
+  "system": "ayona",
+  "mode": "enhanced_uk_lemma",
+  "language": "uk",
+  "lemmatized": true,
+  "dataset": "LongMemEval",
+  "total_questions": 10,
+  "top_k": 10,
+  "elapsed_seconds": 31.0,
+  "avg_latency_ms": 3100.8,
+  "metrics": {
+    "R@1": 0.8,
+    "R@5": 1.0,
+    "R@10": 1.0,
+    "MRR": 0.9,
+    "NDCG@10": 0.9261859507142916
+  },
+  "by_category": {
+    "single-session-user": {
+      "R@1": 0.8,
+      "R@5": 1.0,
+      "R@10": 1.0,
+      "MRR": 0.9,
+      "NDCG@10": 0.9261859507142916
+    }
+  },
+  "per_question": [
+    {
+      "question_id": "e47becba",
+      "question": "Який ступінь я закінчив?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_280352e9"
+      ],
+      "retrieved_ids": [
+        "f6859b48_2",
+        "answer_280352e9",
+        "7045db85_1",
+        "sharegpt_QZMeA7V_17",
+        "3b3a77d9",
+        "d94b721b",
+        "a041cdd4_3",
+        "4fd76316",
+        "e27891d3_2",
+        "ec6ca9ef"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 0.5
+    },
+    {
+      "question_id": "118b2229",
+      "question": "Скільки триває моя щоденна поїздка на роботу?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_40a90d51"
+      ],
+      "retrieved_ids": [
+        "answer_40a90d51",
+        "f0fc84ea",
+        "7d8b5834_1",
+        "ultrachat_392094",
+        "0afa904a",
+        "a0b8b0ad_6",
+        "d600c646",
+        "004edb32",
+        "c22571ff_2",
+        "ultrachat_498215"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "51a45a95",
+      "question": "Де я використав купон на 5 доларів на вершки для кави?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_d61669c7"
+      ],
+      "retrieved_ids": [
+        "answer_d61669c7",
+        "98c198fb",
+        "6e0b1800_2",
+        "dfe646a7_1",
+        "07ba9acd_2",
+        "f32d1ccf_1",
+        "b35610f4_3",
+        "07d1915d_1",
+        "ultrachat_122409",
+        "ultrachat_105249"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "58bf7951",
+      "question": "Яку виставу я відвідав у місцевому громадському театрі?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_355c48bb"
+      ],
+      "retrieved_ids": [
+        "answer_355c48bb",
+        "ultrachat_278141",
+        "sharegpt_M84blrA_53",
+        "7e17ae56_5",
+        "sharegpt_DGiqvVv_270",
+        "ultrachat_446004",
+        "1587bd78_1",
+        "ultrachat_366731",
+        "ultrachat_346947",
+        "ultrachat_132201"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "1e043500",
+      "question": "Як називається список відтворення, який я створив на Spotify?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_3e012175"
+      ],
+      "retrieved_ids": [
+        "answer_3e012175",
+        "01bd9def",
+        "4d0d7984",
+        "ultrachat_271928",
+        "8020d945_2",
+        "2d0d0004",
+        "sharegpt_85Y0l0J_365",
+        "a5959675_2",
+        "eb87aced_6",
+        "0363e91f"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "c5e8278d",
+      "question": "Яким було моє прізвище до того, як я його змінив?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_f6168136"
+      ],
+      "retrieved_ids": [
+        "answer_f6168136",
+        "aaf71ce2_2",
+        "861ed841_1",
+        "fc6549b2",
+        "ultrachat_474903",
+        "64767b7f",
+        "ultrachat_269739",
+        "89b1028d_1",
+        "58b76d44_2",
+        "b1265fd7_1"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "6ade9755",
+      "question": "Де я відвідую заняття йогою?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_9398da02"
+      ],
+      "retrieved_ids": [
+        "ec8fa65d_2",
+        "answer_9398da02",
+        "ultrachat_462",
+        "ultrachat_329610",
+        "sharegpt_mJ7MnQS_31",
+        "ultrachat_270925",
+        "ultrachat_393203",
+        "e49a0b52_1",
+        "4bc2cef9_1",
+        "7c5ab02a_2"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 0.5
+    },
+    {
+      "question_id": "6f9b354f",
+      "question": "У який колір я перефарбував стіни своєї спальні?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_feb5200f"
+      ],
+      "retrieved_ids": [
+        "answer_feb5200f",
+        "a79f1a04_1",
+        "ultrachat_549317",
+        "sharegpt_IuLT3VI_9",
+        "54d06eeb",
+        "331197d5_3",
+        "0c0f2449_2",
+        "2c275178_1",
+        "c22eca8c_1",
+        "60207b41_1"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "58ef2f1c",
+      "question": "Коли я був волонтером на обіді зі збору коштів у місцевому притулку для тварин?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_59547700"
+      ],
+      "retrieved_ids": [
+        "answer_59547700",
+        "e6ab6a7b_2",
+        "ultrachat_5212",
+        "13f3da23_3",
+        "ultrachat_246324",
+        "sharegpt_RFw4j0W_0",
+        "e82ce7cd_1",
+        "ultrachat_477344",
+        "sharegpt_eHZgwR0_9",
+        "sharegpt_zZDs1bC_0"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "f8c5f88b",
+      "question": "Де я купив нову тенісну ракетку?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_c3567066"
+      ],
+      "retrieved_ids": [
+        "answer_c3567066",
+        "15232887_1",
+        "68ace657_1",
+        "84a93262",
+        "sharegpt_TKj3yO8_0",
+        "sharegpt_JSljtOI_0",
+        "7746ba1b_2",
+        "1ede478b",
+        "394f846b",
+        "91880423"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    }
+  ]
+}

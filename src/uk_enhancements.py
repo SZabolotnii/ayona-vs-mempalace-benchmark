@@ -4,8 +4,8 @@ Ukrainian-specific BM25 enhancements: temporal date parsing and keyword overlap 
 Drop-in Ukrainian counterpart to enhancements.py.
 Imported conditionally by lme_adapter.py when --language uk is set.
 
-Requires pymorphy2 for lemmatization (optional):
-  pip install pymorphy2 pymorphy2-dicts-uk
+Requires pymorphy3 for lemmatization (optional, Python 3.11+ compatible):
+  pip install pymorphy3 pymorphy3-dicts-uk
 """
 import re
 from datetime import datetime, timedelta
@@ -20,14 +20,14 @@ def tokenize_uk(text: str) -> List[str]:
 
 
 def make_lemmatizer() -> Callable[[str], List[str]]:
-    """Return a Ukrainian lemmatizer using pymorphy2.
+    """Return a Ukrainian lemmatizer using pymorphy3 (Python 3.11+ compatible).
 
-    Requires: pip install pymorphy2 pymorphy2-dicts-uk
-    Falls back to basic tokenizer if pymorphy2 is not installed.
+    Requires: pip install pymorphy3 pymorphy3-dicts-uk
+    Falls back to basic tokenizer if pymorphy3 is not installed.
     """
     try:
-        import pymorphy2
-        morph = pymorphy2.MorphAnalyzer(lang="uk")
+        import pymorphy3
+        morph = pymorphy3.MorphAnalyzer(lang="uk")
 
         def lemmatize(text: str) -> List[str]:
             tokens = re.findall(r"\w+", text.lower())
@@ -36,8 +36,8 @@ def make_lemmatizer() -> Callable[[str], List[str]]:
         return lemmatize
     except ImportError:
         print(
-            "WARNING: pymorphy2 not installed — falling back to basic tokenizer.\n"
-            "  Install with: pip install pymorphy2 pymorphy2-dicts-uk"
+            "WARNING: pymorphy3 not installed — falling back to basic tokenizer.\n"
+            "  Install with: pip install pymorphy3 pymorphy3-dicts-uk"
         )
         return tokenize_uk
 

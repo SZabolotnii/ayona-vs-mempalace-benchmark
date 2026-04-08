@@ -175,9 +175,44 @@ After the initial BM25 benchmark, we implemented and tested four approaches:
 
 The concept of query expansion for preference-type queries remains promising, but the infrastructure overhead requires a lighter implementation — a targeted micro-call, not a full GGUF pipeline, for the 6% of queries that need it.
 
+**Done: Ukrainian morphology test** — see below.
+
 **Next: Selective hybrid routing** — classify queries and route to BM25 or hybrid based on query type. Preference and multi-session → hybrid. Everything else → BM25 enhanced.
 
 **Next: LoCoMo benchmark** (1,986 multi-hop questions) — stress-test the multi-session weakness we identified.
+
+---
+
+## Bonus: Does BM25 Work on Ukrainian?
+
+Ayona's knowledge base is primarily in Ukrainian. Ukrainian has rich morphology — 7 noun cases, verb aspects, gender — meaning one word can appear in 10+ surface forms. "Лікар" (doctor, nominative) becomes "лікаря" (genitive), "лікарю" (dative), "лікарем" (instrumental). These are treated as distinct tokens by vanilla BM25.
+
+We translated a 10-question subset of LongMemEval to Ukrainian using Google Translate and ran four configurations:
+
+| Config | R@1 | R@5 | R@10 | MRR | ms/q |
+|--------|-----|-----|------|-----|------|
+| BM25 baseline (EN, 500Q ref) | 86.2% | **96.8%** | 98.2% | 90.5% | 20 |
+| BM25 baseline (UK, 10Q) | 80.0% | **90.0%** | 100.0% | 86.1% | 40 |
+| BM25 enhanced (UK, 10Q) | 80.0% | **90.0%** | 100.0% | 86.2% | 58 |
+| BM25 + pymorphy3 lemma (UK) | 80.0% | **100.0%** | 100.0% | 90.0% | 1,792 |
+| BM25 enhanced + lemma (UK) | 80.0% | **100.0%** | 100.0% | 90.0% | 3,101 |
+
+**Three findings:**
+
+**1. Ukrainian morphology costs ~7% R@5.** Without lemmatization, BM25 drops from 96.8% (English) to 90.0% (Ukrainian). This is the vocabulary mismatch penalty — query tokens like "купив" (bought, masculine past) don't match "купила" (bought, feminine past) in the haystack.
+
+**2. pymorphy3 lemmatization fully compensates.** With Ukrainian morphological normalization via [pymorphy3](https://github.com/kmike/pymorphy3), R@5 reaches 100% on the 10-question pilot. All case variants of a word collapse to their dictionary form before indexing and querying.
+
+**3. The latency cost is real but avoidable.** Lemmatizing at query time costs 1,792ms/q — a 45x overhead. The production solution: **lemmatize at index time** (once, when cards are added to the knowledge base). Query-time cost then drops to near-zero.
+
+The pilot covers only the `single-session-user` category with 10 questions — a directional result, not a final verdict. A full 50-question multi-category run is planned. But the pattern is clear: for morphologically rich languages, lemmatization is not optional.
+
+```bash
+# Run Ukrainian benchmark yourself
+pip install pymorphy3 pymorphy3-dicts-uk
+python src/translate.py data/longmemeval_s_cleaned.json --limit 10 --out data/longmemeval_uk_10q.json
+python src/lme_adapter.py data/longmemeval_uk_10q.json --mode bm25 --language uk --lemmatize -v
+```
 
 ---
 
