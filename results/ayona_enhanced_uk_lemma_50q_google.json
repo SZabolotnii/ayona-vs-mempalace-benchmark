@@ -1,0 +1,1229 @@
+{
+  "system": "ayona",
+  "mode": "enhanced_uk_lemma",
+  "language": "uk",
+  "lemmatized": true,
+  "dataset": "LongMemEval",
+  "total_questions": 50,
+  "top_k": 10,
+  "elapsed_seconds": 132.1,
+  "avg_latency_ms": 2641.9,
+  "metrics": {
+    "R@1": 0.86,
+    "R@5": 0.96,
+    "R@10": 1.0,
+    "MRR": 0.9125,
+    "NDCG@10": 0.9339078215635915
+  },
+  "by_category": {
+    "single-session-user": {
+      "R@1": 0.86,
+      "R@5": 0.96,
+      "R@10": 1.0,
+      "MRR": 0.9125,
+      "NDCG@10": 0.9339078215635915
+    }
+  },
+  "per_question": [
+    {
+      "question_id": "e47becba",
+      "question": "Який ступінь я закінчив?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_280352e9"
+      ],
+      "retrieved_ids": [
+        "f6859b48_2",
+        "answer_280352e9",
+        "7045db85_1",
+        "sharegpt_QZMeA7V_17",
+        "3b3a77d9",
+        "d94b721b",
+        "a041cdd4_3",
+        "4fd76316",
+        "e27891d3_2",
+        "ec6ca9ef"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 0.5
+    },
+    {
+      "question_id": "118b2229",
+      "question": "Скільки триває моя щоденна поїздка на роботу?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_40a90d51"
+      ],
+      "retrieved_ids": [
+        "answer_40a90d51",
+        "f0fc84ea",
+        "7d8b5834_1",
+        "ultrachat_392094",
+        "0afa904a",
+        "a0b8b0ad_6",
+        "d600c646",
+        "004edb32",
+        "c22571ff_2",
+        "ultrachat_498215"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "51a45a95",
+      "question": "Де я використав купон на 5 доларів на вершки для кави?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_d61669c7"
+      ],
+      "retrieved_ids": [
+        "answer_d61669c7",
+        "98c198fb",
+        "6e0b1800_2",
+        "dfe646a7_1",
+        "07ba9acd_2",
+        "f32d1ccf_1",
+        "b35610f4_3",
+        "07d1915d_1",
+        "ultrachat_122409",
+        "ultrachat_105249"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "58bf7951",
+      "question": "Яку виставу я відвідав у місцевому громадському театрі?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_355c48bb"
+      ],
+      "retrieved_ids": [
+        "answer_355c48bb",
+        "ultrachat_278141",
+        "sharegpt_M84blrA_53",
+        "7e17ae56_5",
+        "sharegpt_DGiqvVv_270",
+        "ultrachat_446004",
+        "1587bd78_1",
+        "ultrachat_366731",
+        "ultrachat_346947",
+        "ultrachat_132201"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "1e043500",
+      "question": "Як називається список відтворення, який я створив на Spotify?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_3e012175"
+      ],
+      "retrieved_ids": [
+        "answer_3e012175",
+        "01bd9def",
+        "4d0d7984",
+        "ultrachat_271928",
+        "8020d945_2",
+        "2d0d0004",
+        "a5959675_2",
+        "sharegpt_85Y0l0J_365",
+        "eb87aced_6",
+        "0363e91f"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "c5e8278d",
+      "question": "Яким було моє прізвище до того, як я його змінив?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_f6168136"
+      ],
+      "retrieved_ids": [
+        "answer_f6168136",
+        "aaf71ce2_2",
+        "861ed841_1",
+        "ultrachat_474903",
+        "fc6549b2",
+        "64767b7f",
+        "ultrachat_269739",
+        "89b1028d_1",
+        "58b76d44_2",
+        "524597e4_1"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "6ade9755",
+      "question": "Де я відвідую заняття йогою?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_9398da02"
+      ],
+      "retrieved_ids": [
+        "ec8fa65d_2",
+        "answer_9398da02",
+        "ultrachat_462",
+        "ultrachat_329610",
+        "ultrachat_270925",
+        "ultrachat_393203",
+        "sharegpt_mJ7MnQS_31",
+        "e49a0b52_1",
+        "4bc2cef9_1",
+        "7c5ab02a_2"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 0.5
+    },
+    {
+      "question_id": "6f9b354f",
+      "question": "У який колір я перефарбував стіни своєї спальні?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_feb5200f"
+      ],
+      "retrieved_ids": [
+        "answer_feb5200f",
+        "a79f1a04_1",
+        "ultrachat_549317",
+        "sharegpt_IuLT3VI_9",
+        "54d06eeb",
+        "331197d5_3",
+        "0c0f2449_2",
+        "2c275178_1",
+        "c22eca8c_1",
+        "60207b41_1"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "58ef2f1c",
+      "question": "Коли я був волонтером на обіді зі збору коштів у місцевому притулку для тварин?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_59547700"
+      ],
+      "retrieved_ids": [
+        "answer_59547700",
+        "e6ab6a7b_2",
+        "ultrachat_5212",
+        "13f3da23_3",
+        "ultrachat_246324",
+        "sharegpt_RFw4j0W_0",
+        "e82ce7cd_1",
+        "ultrachat_477344",
+        "sharegpt_eHZgwR0_9",
+        "sharegpt_zZDs1bC_0"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "f8c5f88b",
+      "question": "Де я купив нову тенісну ракетку?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_c3567066"
+      ],
+      "retrieved_ids": [
+        "answer_c3567066",
+        "15232887_1",
+        "68ace657_1",
+        "84a93262",
+        "sharegpt_TKj3yO8_0",
+        "sharegpt_JSljtOI_0",
+        "7746ba1b_2",
+        "1ede478b",
+        "394f846b",
+        "91880423"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "5d3d2817",
+      "question": "Якою була моя попередня професія?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_235eb6fb"
+      ],
+      "retrieved_ids": [
+        "sharegpt_ipLglky_48",
+        "e93efd9a_1",
+        "sharegpt_bTDMt3m_64",
+        "670ca40e",
+        "sharegpt_8zsFRKh_0",
+        "answer_235eb6fb",
+        "sharegpt_mtS0qOD_65",
+        "4785e1f2_1",
+        "f0ecaea5_1",
+        "7e6bcfa7_1"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "hit_at_10": true,
+      "mrr": 0.16666666666666666
+    },
+    {
+      "question_id": "7527f7e2",
+      "question": "Скільки я витратив на дизайнерську сумочку?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_7cb94507"
+      ],
+      "retrieved_ids": [
+        "answer_7cb94507",
+        "864a563d_3",
+        "sharegpt_xIDRgaY_0",
+        "sharegpt_cRrfdsc_0",
+        "44bbd8cd_2",
+        "4e2acecc",
+        "ultrachat_136979",
+        "sharegpt_bTDMt3m_0",
+        "afbd7193_1",
+        "60147f90_1"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "c960da58",
+      "question": "Скільки списків відтворення в мене на Spotify?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_e05e4612"
+      ],
+      "retrieved_ids": [
+        "answer_e05e4612",
+        "89d3053f",
+        "737f3685_1",
+        "sharegpt_9iUZNsL_0",
+        "5edfe253_2",
+        "sharegpt_e328KPR_0",
+        "ultrachat_198948",
+        "705b5399_3",
+        "ae15e8b6_2",
+        "b65f51fb_5"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "3b6f954b",
+      "question": "Де я відвідував програму навчання за кордоном?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_94030872"
+      ],
+      "retrieved_ids": [
+        "answer_94030872",
+        "ultrachat_230611",
+        "ultrachat_64326",
+        "ultrachat_466603",
+        "c271c071",
+        "f5f4b6f6_2",
+        "sharegpt_tgr1bpv_17",
+        "ultrachat_572251",
+        "4b1af06f_1",
+        "sharegpt_kpnwrGe_12"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "726462e0",
+      "question": "Яку знижку я отримав на свою першу покупку від нового бренду одягу?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_f38f679b"
+      ],
+      "retrieved_ids": [
+        "answer_f38f679b",
+        "741c6781_1",
+        "9c05acfe_2",
+        "ultrachat_527342",
+        "5b83c26e_1",
+        "cdd9704d_1",
+        "ce144f08",
+        "7e4dab66_1",
+        "ultrachat_450587",
+        "6ef99651_2"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "94f70d80",
+      "question": "Скільки часу мені знадобилося, щоб зібрати книжкову полицю IKEA?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_c63c0458"
+      ],
+      "retrieved_ids": [
+        "answer_c63c0458",
+        "67045503",
+        "ec628e8d_2",
+        "sharegpt_6fTnCnw_76",
+        "43df393f",
+        "9a59023e_1",
+        "3d17c489_1",
+        "4e77dbbe_5",
+        "ultrachat_416769",
+        "708e39b6_2"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "66f24dbb",
+      "question": "Що я купила сестрі на день народження?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_fea2e4d3"
+      ],
+      "retrieved_ids": [
+        "answer_fea2e4d3",
+        "89452526_2",
+        "0cf86cbe_2",
+        "ca3a4e4f_1",
+        "8d46b8fa_1",
+        "ultrachat_59420",
+        "b6858c2a_2",
+        "fce8bb8a_2",
+        "51c262b6_1",
+        "3fa35683_7"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "ad7109d1",
+      "question": "Яка швидкість у мене за новим тарифним планом Інтернету?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_679840f8"
+      ],
+      "retrieved_ids": [
+        "1d6744b5_1",
+        "answer_679840f8",
+        "af4d4ecd_4",
+        "d92cc997",
+        "3dc02d26_2",
+        "3030efec_2",
+        "06121f7f_1",
+        "f2939479_1",
+        "a041cdd4_4",
+        "fb721812_2"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 0.5
+    },
+    {
+      "question_id": "af8d2e46",
+      "question": "Скільки сорочок я зібрав для своєї 5-денної подорожі до Коста-Ріки?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_82a04f59"
+      ],
+      "retrieved_ids": [
+        "answer_82a04f59",
+        "3a1ea336_7",
+        "33c3b457",
+        "32a67b35",
+        "d5a6f455_2",
+        "sharegpt_5Jfg91n_0",
+        "ultrachat_164840",
+        "ultrachat_560731",
+        "6f341f96_3",
+        "sharegpt_U9634oD_0"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "dccbc061",
+      "question": "Якою була моя попередня позиція щодо духовності?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_8f276838"
+      ],
+      "retrieved_ids": [
+        "answer_8f276838",
+        "sharegpt_MKMWjX0_25",
+        "b2a885b9",
+        "8d74c5f6",
+        "4af27eab_2",
+        "f4f4b504_2",
+        "657ab20c_1",
+        "3c614701",
+        "ultrachat_519037",
+        "0f417163"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "c8c3f81d",
+      "question": "Якої марки мої улюблені кросівки?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_761acef8"
+      ],
+      "retrieved_ids": [
+        "answer_761acef8",
+        "19ec83c5_1",
+        "66e94928",
+        "25432e10",
+        "eb403c80_2",
+        "9c5f1314_1",
+        "sharegpt_tiXLrgw_0",
+        "05be3ff0_4",
+        "2b16f3d6_1",
+        "2aa70c9c_2"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "8ebdbe50",
+      "question": "Яку сертифікацію я пройшов минулого місяця?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_8ad8a34f"
+      ],
+      "retrieved_ids": [
+        "answer_8ad8a34f",
+        "b53f447a_1",
+        "sharegpt_n6Ej34Y_75",
+        "90a5e1f3_1",
+        "27d378b2_3",
+        "ultrachat_194514",
+        "sharegpt_mJ7MnQS_31",
+        "326f41d8",
+        "90f16f14_2",
+        "03b4d5d8_2"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "6b168ec8",
+      "question": "Скільки у мене велосипедів?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_e623ae87"
+      ],
+      "retrieved_ids": [
+        "answer_e623ae87",
+        "33dff20c_3",
+        "443688cc_2",
+        "afffd8ec_3",
+        "65bc93cf_2",
+        "ultrachat_473",
+        "ultrachat_414934",
+        "sharegpt_hUhgRkO_0",
+        "ultrachat_249928",
+        "ultrachat_499691"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "75499fd8",
+      "question": "Якої породи моя собака?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_723bf11f"
+      ],
+      "retrieved_ids": [
+        "answer_723bf11f",
+        "533372c8_3",
+        "sharegpt_yPCVYhX_0",
+        "18b0d357_1",
+        "eb0d8dc1_7",
+        "3e7df334_1",
+        "sharegpt_1kE6haW_276",
+        "sharegpt_jBafAKm_0",
+        "5328c3c2_2",
+        "990b60df_1"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "21436231",
+      "question": "Скільки ротового окуня я спіймав під час своєї риболовлі на озері Мічиган?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_1e6d4567"
+      ],
+      "retrieved_ids": [
+        "answer_1e6d4567",
+        "7a7a4bf0_4",
+        "sharegpt_omPL4EE_0",
+        "sharegpt_G8j6c8J_38",
+        "0d0a89dc_1",
+        "a3118ef0_1",
+        "d0785ee9_1",
+        "sharegpt_uELkJdb_24",
+        "3197d998_6",
+        "sharegpt_wrwD6bG_0"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "95bcc1c8",
+      "question": "Скількох гумористів-аматорів я спостерігав за виступами під відкритим мікрофоном?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_cb742a61"
+      ],
+      "retrieved_ids": [
+        "answer_cb742a61",
+        "sharegpt_hRba933_47",
+        "abeda028",
+        "37b1051a_2",
+        "d87809b7_1",
+        "396238f9",
+        "e201572a",
+        "d59a335d",
+        "bff03174",
+        "953aaad5_1"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "0862e8bf",
+      "question": "Як звуть мого кота?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_c6fd8ebd"
+      ],
+      "retrieved_ids": [
+        "answer_c6fd8ebd",
+        "2442d5b9",
+        "sharegpt_3BkB8g5_0",
+        "sharegpt_oLlUxYj_40",
+        "sharegpt_WhKs0Le_0",
+        "ultrachat_511593",
+        "ultrachat_102040",
+        "6c172949_1",
+        "f31033c0_2",
+        "a20b50bc"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "853b0a1d",
+      "question": "Скільки мені було років, коли моя бабуся подарувала мені срібне намисто?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_69811d4a"
+      ],
+      "retrieved_ids": [
+        "answer_69811d4a",
+        "c70f9f9c",
+        "3fa35683_3",
+        "f7a61595_4",
+        "ultrachat_376940",
+        "128082f8_1",
+        "sharegpt_B7mSlfQ_55",
+        "66a6a097_2",
+        "f71bf532_1",
+        "sharegpt_vHatqNp_15"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "a06e4cfe",
+      "question": "Яке співвідношення джину та вермуту мені краще для класичного джину мартіні?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_6fe9fb49"
+      ],
+      "retrieved_ids": [
+        "answer_6fe9fb49",
+        "84fb50bb_3",
+        "de64539a_2",
+        "0c891c0b_1",
+        "ee43db4a",
+        "ultrachat_231287",
+        "3c2e6725",
+        "9de2c795",
+        "ultrachat_442201",
+        "af257b0b_2"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "37d43f65",
+      "question": "До якого об’єму оперативної пам’яті я оновив свій ноутбук?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_55161935"
+      ],
+      "retrieved_ids": [
+        "answer_55161935",
+        "sharegpt_MOpCbrr_0",
+        "c8c3892a_1",
+        "ca12cb71_1",
+        "fec04f53_2",
+        "3dcf1e0b_2",
+        "63587769",
+        "97795a16_1",
+        "sharegpt_wwPcW8o_0",
+        "ffe473f3_1"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "b86304ba",
+      "question": "Скільки коштує картина із заходом сонця з точки зору суми, яку я за неї заплатив?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_645b0329"
+      ],
+      "retrieved_ids": [
+        "answer_645b0329",
+        "e831a29f_1",
+        "sharegpt_xGoJZ6Z_0",
+        "ultrachat_393789",
+        "fe1e4351_1",
+        "65f3c006_1",
+        "ultrachat_10525",
+        "8e9425ef_1",
+        "233605cc_1",
+        "ultrachat_328696"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "d52b4f67",
+      "question": "Де я був на весіллі свого двоюрідного брата?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_0df6aa4b"
+      ],
+      "retrieved_ids": [
+        "answer_0df6aa4b",
+        "sharegpt_1oT9jLk_9",
+        "62a6d083",
+        "sharegpt_n6Ej34Y_75",
+        "84daebd7_1",
+        "sharegpt_LOF3smB_15",
+        "7f5e5351_2",
+        "ultrachat_481735",
+        "cd1f21d0_3",
+        "ultrachat_127631"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "25e5aa4f",
+      "question": "Де я отримав ступінь бакалавра комп’ютерних наук?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_986de8c3"
+      ],
+      "retrieved_ids": [
+        "answer_986de8c3",
+        "18807892_4",
+        "48f804a3",
+        "998616b4_1",
+        "2769b367_3",
+        "ca5ff3b4",
+        "3dfdabbf",
+        "d750b298_1",
+        "sharegpt_8cFNcVG_0",
+        "sharegpt_UM2wLW9_0"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "caf9ead2",
+      "question": "Скільки часу зайняв переїзд в нову квартиру?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_0714183a"
+      ],
+      "retrieved_ids": [
+        "answer_0714183a",
+        "f684ac4c_2",
+        "fcc6d66d_1",
+        "ultrachat_137778",
+        "7ae303b7_1",
+        "sharegpt_3D3oQC0_213",
+        "44713827_2",
+        "f832a9d4_2",
+        "d2907bd6",
+        "68efdf15_2"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "8550ddae",
+      "question": "Який тип коктейлю я пробував минулих вихідних?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_c8354ae9"
+      ],
+      "retrieved_ids": [
+        "answer_c8354ae9",
+        "a7189b75",
+        "c7a15bdc",
+        "71cf5aeb_3",
+        "3b13915f",
+        "7b78417e_1",
+        "e10dfffb_1",
+        "a6109135_1",
+        "8ec23b2c",
+        "d7e234e5"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "60d45044",
+      "question": "Який сорт рису мій улюблений?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_9cddca88"
+      ],
+      "retrieved_ids": [
+        "answer_9cddca88",
+        "ultrachat_384646",
+        "f90c44e6_2",
+        "fcc6d66d_1",
+        "a76e7e3c_2",
+        "sharegpt_N6xRqWs_0",
+        "0c0f2449_1",
+        "af4d4ecd_2",
+        "fec059c5",
+        "ultrachat_307301"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "3f1e9474",
+      "question": "З ким я мав розмову про долю?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_57fc1954"
+      ],
+      "retrieved_ids": [
+        "answer_57fc1954",
+        "205f348b_2",
+        "4f23a396_1",
+        "d771ea6d_2",
+        "097cefd0_1",
+        "ultrachat_14392",
+        "3aac691d_2",
+        "ultrachat_477598",
+        "sharegpt_kkqlRlo_13",
+        "f67d993a_4"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "86b68151",
+      "question": "Де я купив нову книжкову полицю?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_dc11c1eb"
+      ],
+      "retrieved_ids": [
+        "answer_dc11c1eb",
+        "4e671700",
+        "3d72c0c0",
+        "ultrachat_121159",
+        "d1bd26fb_2",
+        "d8454317_4",
+        "e200d96c_2",
+        "fb5dd87f_7",
+        "48ad2a93",
+        "93450132"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "577d4d32",
+      "question": "О котрій годині я припиняю перевіряти робочу електронну пошту та повідомлення?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_0dd4d99a"
+      ],
+      "retrieved_ids": [
+        "ultrachat_125084",
+        "cba89032",
+        "449b918c_1",
+        "f60245ed",
+        "2ef53f61_2",
+        "92a6a6f7_2",
+        "sharegpt_1ByFFwm_0",
+        "answer_0dd4d99a",
+        "3dda0fb5_3",
+        "26f9a255_1"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "hit_at_10": true,
+      "mrr": 0.125
+    },
+    {
+      "question_id": "ec81a493",
+      "question": "Скільки примірників дебютного альбому мого улюбленого виконавця було випущено в усьому світі?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_ed1982fc"
+      ],
+      "retrieved_ids": [
+        "answer_ed1982fc",
+        "ultrachat_413665",
+        "3785c8fa",
+        "6f55019d",
+        "ffbd49a4",
+        "sharegpt_5ncxIuf_44",
+        "616fdd27",
+        "ultrachat_447961",
+        "ab4643a2_4",
+        "4ed321f9"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "15745da0",
+      "question": "Як довго я колекціоную старовинні фотоапарати?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_586de428"
+      ],
+      "retrieved_ids": [
+        "07d33eaa",
+        "answer_586de428",
+        "sharegpt_IzpzBot_0",
+        "1c662b7b_1",
+        "64a97d9b",
+        "3cec6e2b_2",
+        "a4f22269",
+        "ultrachat_383425",
+        "8376624e",
+        "ab281b6a"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 0.5
+    },
+    {
+      "question_id": "e01b8e2f",
+      "question": "Куди я поїхав у тижневу подорож зі своєю родиною?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_5ca6cd28"
+      ],
+      "retrieved_ids": [
+        "answer_5ca6cd28",
+        "d4cdb464",
+        "ultrachat_57579",
+        "8be2c3f1",
+        "e74be4c6_4",
+        "b2543a58_3",
+        "8acfa731",
+        "d31c3ec8_1",
+        "79bb1298_4",
+        "97338ddd_1"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "bc8a6e93",
+      "question": "Що я спекла на день народження своєї племінниці?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_e6143162"
+      ],
+      "retrieved_ids": [
+        "answer_e6143162",
+        "f62bfe2b_1",
+        "bc53dae7",
+        "a6c41826_3",
+        "ultrachat_44533",
+        "ultrachat_30024",
+        "sharegpt_W9DAhiE_0",
+        "316dc9f8",
+        "623ea729_1",
+        "sharegpt_Us25gXO_18"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "ccb36322",
+      "question": "Як називається служба потокової передачі музики, якою я користуюся останнім часом?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_f1fbb330"
+      ],
+      "retrieved_ids": [
+        "04a0b385",
+        "06d1a1a0",
+        "answer_f1fbb330",
+        "8b1019b8_1",
+        "facfdfe2",
+        "162ff451",
+        "06eccfec",
+        "46d9d476",
+        "bdcee74e_3",
+        "ultrachat_380871"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 0.3333333333333333
+    },
+    {
+      "question_id": "001be529",
+      "question": "Як довго я чекав на рішення щодо моєї заяви про надання притулку?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_530960c1"
+      ],
+      "retrieved_ids": [
+        "answer_530960c1",
+        "sharegpt_YQ4UlQM_83",
+        "0f71db75_1",
+        "de877349",
+        "84648e61_2",
+        "c8854b28",
+        "3722ea11_2",
+        "a244d459",
+        "ultrachat_355671",
+        "sharegpt_L5SCdrp_0"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "b320f3f8",
+      "question": "Яку фігурку я купив у комісійному магазині?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_5cc9b056"
+      ],
+      "retrieved_ids": [
+        "answer_5cc9b056",
+        "d3a3f421_2",
+        "sharegpt_4FCMpJR_0",
+        "aae4411b_2",
+        "e28f75f4",
+        "1b71c896_2",
+        "5e4bb245_2",
+        "8bb8bc0d",
+        "f2797fac",
+        "f50d2c98"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "19b5f2b3",
+      "question": "Як довго я був у Японії?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_5ff494b9"
+      ],
+      "retrieved_ids": [
+        "answer_5ff494b9",
+        "ultrachat_440262",
+        "b65f51fb_5",
+        "51adc57e_2",
+        "0f73eee7_2",
+        "f379d356_1",
+        "86c8f348_1",
+        "cf530425_2",
+        "9970ac13_2",
+        "01a27982_1"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "4fd1909e",
+      "question": "Де я був на концерті Imagine Dragons?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_2952aee4"
+      ],
+      "retrieved_ids": [
+        "answer_2952aee4",
+        "ultrachat_186237",
+        "2479cbae",
+        "sharegpt_hO4FoVt_0",
+        "sharegpt_TsCON0V_0",
+        "dedfc119_1",
+        "sharegpt_0I1ibsp_13",
+        "sharegpt_NxG2nGm_298",
+        "sharegpt_Y6XO6Br_0",
+        "94c582bb_2"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "545bd2b5",
+      "question": "Скільки часу я в середньому проводжу в Instagram на день?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_47ffab4c"
+      ],
+      "retrieved_ids": [
+        "answer_47ffab4c",
+        "b7f69a7d_1",
+        "6e672b84_2",
+        "cc021f81_2",
+        "32615aa6_3",
+        "fd18c316",
+        "sharegpt_nuYnG53_0",
+        "1351505a_1",
+        "ultrachat_317048",
+        "9f9384ed_1"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    },
+    {
+      "question_id": "8a137a7f",
+      "question": "Лампу якого типу я замінив у своїй нічній лампі?",
+      "question_type": "single-session-user",
+      "relevant_ids": [
+        "answer_15d63a22"
+      ],
+      "retrieved_ids": [
+        "answer_15d63a22",
+        "77908e43_1",
+        "ac583170_2",
+        "20507d15_2",
+        "ultrachat_90882",
+        "e2cb1647",
+        "d298714d_2",
+        "ultrachat_59795",
+        "fcff2dc4_3",
+        "65ca99fb_1"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "mrr": 1.0
+    }
+  ]
+}

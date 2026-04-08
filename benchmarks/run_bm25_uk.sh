@@ -15,7 +15,7 @@
 
 set -euo pipefail
 
-DATA="${1:-data/longmemeval_uk_50q.json}"
+DATA="${1:-data/longmemeval_uk_50q_google.json}"
 
 if [ ! -f "$DATA" ]; then
   echo "ERROR: Ukrainian dataset not found: $DATA"
@@ -32,28 +32,28 @@ echo ""
 # 1. BM25 baseline (no lemmatization, no Ukrainian enhancements)
 echo "[1/4] BM25 baseline (UK text, no lemma)"
 python src/lme_adapter.py "$DATA" --mode bm25 --language uk \
-    --out results/ayona_bm25_uk_50q.json -v
+    --out results/ayona_bm25_uk_50q_google.json -v
 
 echo ""
 
 # 2. BM25 enhanced (UK temporal patterns + UK stop words, no lemma)
 echo "[2/4] BM25 enhanced (UK temporal + stop words, no lemma)"
 python src/lme_adapter.py "$DATA" --mode enhanced --language uk \
-    --out results/ayona_enhanced_uk_50q.json -v
+    --out results/ayona_enhanced_uk_50q_google.json -v
 
 echo ""
 
-# 3. BM25 + pymorphy2 lemmatization (no enhancements)
-echo "[3/4] BM25 baseline + pymorphy2 lemmatization"
+# 3. BM25 + pymorphy3 lemmatization (no enhancements)
+echo "[3/4] BM25 baseline + pymorphy3 lemmatization"
 python src/lme_adapter.py "$DATA" --mode bm25 --language uk --lemmatize \
-    --out results/ayona_bm25_uk_lemma_50q.json -v
+    --out results/ayona_bm25_uk_lemma_50q_google.json -v
 
 echo ""
 
 # 4. BM25 enhanced + lemmatization (full Ukrainian stack)
-echo "[4/4] BM25 enhanced + pymorphy2 lemmatization (full UK stack)"
+echo "[4/4] BM25 enhanced + pymorphy3 lemmatization (full UK stack)"
 python src/lme_adapter.py "$DATA" --mode enhanced --language uk --lemmatize \
-    --out results/ayona_enhanced_uk_lemma_50q.json -v
+    --out results/ayona_enhanced_uk_lemma_50q_google.json -v
 
 echo ""
 echo "=== Summary ==="
@@ -64,10 +64,10 @@ echo "| BM25 baseline (EN ref)    |  EN  | 96.8%|  20  |"
 echo "| BM25 enhanced (EN ref)    |  EN  | 97.4%|  30  |"
 
 for f in \
-    results/ayona_bm25_uk_50q.json \
-    results/ayona_enhanced_uk_50q.json \
-    results/ayona_bm25_uk_lemma_50q.json \
-    results/ayona_enhanced_uk_lemma_50q.json; do
+    results/ayona_bm25_uk_50q_google.json \
+    results/ayona_enhanced_uk_50q_google.json \
+    results/ayona_bm25_uk_lemma_50q_google.json \
+    results/ayona_enhanced_uk_lemma_50q_google.json; do
   if [ -f "$f" ]; then
     label=$(basename "$f" .json | sed 's/ayona_//')
     python3 -c "
