@@ -1,7 +1,7 @@
 ---
 id: medium_ayona_benchmark_part4_en_2026_04_07
-title: "BM25 Beats Embeddings: What a 500-Question Benchmark Taught Us About Retrieval"
-subtitle: "An open-source, apple-to-apple comparison between a production AI agent and a specialized memory library. Part 4"
+title: "Ayona vs Milla: I Challenged a Specialized Memory Library With a 30-Year-Old Algorithm"
+subtitle: "BM25 matched embeddings at 77x the speed. Here's what 500 benchmark questions taught us."
 language: en
 status: draft
 created: 2026-04-07
@@ -10,9 +10,10 @@ platform: medium
 tags: [AI, LLM, retrieval, benchmark, BM25, embeddings, RAG, memory, evaluation, open-source]
 meta_description: "We benchmarked our production BM25 retrieval against MemPalace's embedding-based search on 500 LongMemEval questions. BM25 matched embeddings at 77x the speed. Here's what we learned."
 title_variants:
-  selected: "BM25 Beats Embeddings: What a 500-Question Benchmark Taught Us About Retrieval"
-  v2: "We Assumed Embeddings Would Win. BM25 Had Other Plans."
-  v3: "96.8% Without Embeddings: What Happens When You Actually Benchmark Your RAG Pipeline"
+  selected: "Ayona vs Milla: I Challenged a Specialized Memory Library With a 30-Year-Old Algorithm"
+  v2: "BM25 Beats Embeddings: What a 500-Question Benchmark Taught Us About Retrieval"
+  v3: "We Assumed Embeddings Would Win. BM25 Had Other Plans."
+  v4: "96.8% Without Embeddings: What Happens When You Actually Benchmark Your RAG Pipeline"
 series: "Ayona/OpenClaw Architecture — Part 4"
 ---
 
