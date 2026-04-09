@@ -19,11 +19,17 @@ series: "Ayona/OpenClaw Architecture — Part 4"
 
 > "The best retrieval system is the one you've actually measured." — the hard way
 
+One morning I opened GitHub trending and saw something unusual: a repository called [MemPalace](https://github.com/milla-jovovich/mempalace), authored by **Milla Jovovich** — yes, the actress from Resident Evil — with **32.6k stars**, 4.1k forks, and a description that read:
+
+> *"The highest-scoring AI memory system ever benchmarked. And it's free."*
+
+The repo was real, the benchmarks were published, and the numbers were impressive: **96.6% R@5** on LongMemEval, a rigorous 500-question conversational memory benchmark. A purpose-built memory system with ChromaDB, a four-layer memory stack, and a 30x compression dialect.
+
+Which immediately raised an uncomfortable question for me.
+
 In Part 2 of this series, I described how we built hybrid retrieval for Ayona: BM25 + E5 embeddings, combined via Reciprocal Rank Fusion. At the time, I presented code, architecture diagrams, and real failure cases — but no formal benchmark numbers. We knew it worked well enough for our operational needs. We never asked *how well*.
 
-Then we discovered [MemPalace](https://github.com/milla-jovovich/mempalace) — a specialized memory library that reported **96.6% R@5** on the LongMemEval benchmark. A purpose-built memory system with ChromaDB, a four-layer memory stack, and a 30x compression dialect. Impressive numbers. Benchmarked numbers.
-
-The question became obvious: can our general-purpose agent pipeline compete with a dedicated memory system on the same dataset?
+Now I had a benchmark to compare against. Could our general-purpose agent pipeline compete with a celebrity-endorsed, purpose-built memory system on the same dataset?
 
 We ran the experiment. The results surprised us.
 
