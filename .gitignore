@@ -9,3 +9,10 @@ build/
 .pytest_cache/
 data/*.json
 .DS_Store
+
+# Intermediate/invalid benchmark runs (not authoritative results)
+results/*_gemma*.json
+results/ayona_bm25_uk_50q.json
+results/ayona_bm25_uk_lemma_50q.json
+results/ayona_enhanced_uk_50q.json
+results/ayona_enhanced_uk_lemma_50q.json
