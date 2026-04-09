@@ -5,7 +5,7 @@ subtitle: "An open-source, apple-to-apple comparison between a production AI age
 language: en
 status: draft
 created: 2026-04-07
-updated: 2026-04-07
+updated: 2026-04-09
 platform: medium
 tags: [AI, LLM, retrieval, benchmark, BM25, embeddings, RAG, memory, evaluation, open-source]
 meta_description: "We benchmarked our production BM25 retrieval against MemPalace's embedding-based search on 500 LongMemEval questions. BM25 matched embeddings at 77x the speed. Here's what we learned."
@@ -175,7 +175,7 @@ After the initial BM25 benchmark, we implemented and tested four approaches:
 
 The concept of query expansion for preference-type queries remains promising, but the infrastructure overhead requires a lighter implementation — a targeted micro-call, not a full GGUF pipeline, for the 6% of queries that need it.
 
-**Done: Ukrainian morphology test** — see below.
+**Done: Ukrainian morphology test** (50Q, Google Translate). BM25 without lemmatization: **94.0% R@5** (−3% vs English baseline). With pymorphy3 lemmatization: **96.0% R@5, 100.0% R@10** — full parity with English. The morphology penalty is smaller than expected; lemmatization cost belongs at index time, not query time. See the Bonus section for the full breakdown.
 
 **Next: Selective hybrid routing** — classify queries and route to BM25 or hybrid based on query type. Preference and multi-session → hybrid. Everything else → BM25 enhanced.
 
@@ -252,7 +252,9 @@ The most counterintuitive finding: **adding embeddings (all-MiniLM-L6-v2) to BM2
 
 The uncomfortable lesson: for conversation retrieval, the bottleneck isn't semantic understanding — it's the failure to handle temporal references and implicit preferences. Adding embeddings without addressing these specific failure modes is an expensive way to gain almost nothing.
 
-The practical recommendation: start with BM25. Benchmark it. Analyze the failures by category. Add targeted enhancements (temporal parsing, query expansion) for the specific failure modes you find. Use embeddings selectively, not globally. And measure everything — because the intuitive answer ("embeddings are better") is often wrong.
+One more finding, often overlooked in English-centric benchmarks: **BM25 generalizes to morphologically rich languages**. On Ukrainian (50Q), BM25 achieves 94.0% R@5 without any language-specific tuning — only 3% below the English baseline. Adding pymorphy3 lemmatization restores full parity at 96.0% R@5, 100.0% R@10. The algorithm from 1994 works in 2026 across language families.
+
+The practical recommendation: start with BM25. Benchmark it. Analyze the failures by category. Add targeted enhancements (temporal parsing, query expansion) for the specific failure modes you find. Use embeddings selectively, not globally. Lemmatize at index time for morphologically rich languages. And measure everything — because the intuitive answer ("embeddings are better") is often wrong.
 
 ---
 
